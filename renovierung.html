@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Renovierung & Ausbau | P&N ULTRA Kostenrechner</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}:root{--primary:#7C3AED;--primary-dark:#6D28D9;--gold:#F59E0B;--dark:#0F172A;--gray:#475569;--light:#F1F5F9;--success:#10B981;--orange:#EA580C;--sto:#003366;--blue:#2563EB}body{font-family:'Poppins',sans-serif;color:var(--gray);background:linear-gradient(135deg,#F5F3FF 0%,#EDE9FE 100%)}header{position:fixed;top:0;width:100%;background:rgba(255,255,255,0.95);backdrop-filter:blur(20px);box-shadow:0 4px 30px rgba(0,0,0,0.1);z-index:1000}nav{max-width:1400px;margin:0 auto;padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center}.logo{display:flex;align-items:center;gap:0.8rem}.logo-icon{width:45px;height:45px;background:linear-gradient(135deg,var(--primary),var(--primary-dark));border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;color:white}.logo-text{font-size:1.3rem;font-weight:800;color:var(--dark)}.nav-links{display:flex;gap:2rem;list-style:none}.nav-links a{text-decoration:none;color:var(--gray);font-weight:600}.cta-header{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:white;padding:0.75rem 1.5rem;border-radius:50px;text-decoration:none;font-weight:700}.promo-banner{margin-top:75px;background:var(--dark);padding:0.8rem;text-align:center;color:white}.promo-banner strong{color:var(--gold)}.hero{padding:4rem 2rem 3rem;text-align:center;background:linear-gradient(135deg,var(--primary) 0%,var(--primary-dark) 50%,var(--dark) 100%);color:white}.hero-icon{font-size:4rem;margin-bottom:1rem}.hero h1{font-size:2.5rem;font-weight:900;margin-bottom:1rem}.hero h1 span{color:var(--gold)}.hero p{font-size:1.1rem;opacity:0.95;max-width:800px;margin:0 auto 1.5rem}.hero-badges{display:flex;gap:0.8rem;justify-content:center;flex-wrap:wrap}.badge{background:rgba(255,255,255,0.15);padding:0.5rem 1rem;border-radius:50px;font-size:0.85rem}.badge-gold{background:var(--gold);color:var(--dark);font-weight:700}.badge-sto{background:var(--sto);color:white;font-weight:700}.calc-wrapper{padding:3rem 1.5rem;max-width:1300px;margin:0 auto}.calc-container{background:white;border-radius:24px;box-shadow:0 25px 80px rgba(0,0,0,0.12);overflow:hidden}.calc-header{background:linear-gradient(135deg,var(--primary),var(--primary-dark));color:white;padding:2rem;text-align:center}.calc-header h2{font-size:1.8rem;font-weight:800}.progress-bar{padding:1.5rem 2rem;background:var(--light)}.progress-steps{display:flex;justify-content:space-between;position:relative}.progress-steps::before{content:'';position:absolute;top:20px;left:0;right:0;height:4px;background:#CBD5E1;border-radius:2px}.progress-line{position:absolute;top:20px;left:0;height:4px;background:var(--primary);border-radius:2px;transition:width 0.5s;z-index:1}.progress-step{position:relative;z-index:2;text-align:center;flex:1}.step-circle{width:40px;height:40px;border-radius:50%;background:white;border:4px solid #CBD5E1;display:flex;align-items:center;justify-content:center;margin:0 auto 0.5rem;font-weight:700;font-size:0.9rem;color:var(--gray)}.progress-step.active .step-circle{background:var(--primary);border-color:var(--primary);color:white;transform:scale(1.15)}.progress-step.completed .step-circle{background:var(--success);border-color:var(--success);color:white}.step-label{font-size:0.65rem;font-weight:600;color:var(--gray)}.wizard-content{padding:2.5rem;min-height:500px}.step-title{font-size:1.5rem;font-weight:800;color:var(--dark);margin-bottom:0.5rem}.step-subtitle{color:var(--gray);margin-bottom:1.5rem}.mode-toggle{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.5rem}.mode-card{padding:1.5rem;border-radius:16px;cursor:pointer;text-align:center;border:3px solid transparent;transition:all 0.3s}.mode-card.arbeit{background:linear-gradient(135deg,#DBEAFE,#EFF6FF);border-color:#93C5FD}.mode-card.komplett{background:linear-gradient(135deg,#D1FAE5,#ECFDF5);border-color:#6EE7B7}.mode-card.selected{transform:scale(1.02);box-shadow:0 10px 30px rgba(0,0,0,0.15)}.mode-card.arbeit.selected{border-color:var(--blue);background:linear-gradient(135deg,#3B82F6,#2563EB);color:white}.mode-card.komplett.selected{border-color:var(--success);background:linear-gradient(135deg,#10B981,#059669);color:white}.mode-icon{font-size:2.5rem;margin-bottom:0.5rem}.mode-title{font-size:1.1rem;font-weight:800}.mode-desc{font-size:0.75rem;opacity:0.9}.mode-badge{display:inline-block;margin-top:0.5rem;padding:0.3rem 0.8rem;border-radius:50px;font-size:0.7rem;font-weight:700;background:rgba(255,255,255,0.3)}.project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}.project-card{background:var(--light);border:3px solid transparent;border-radius:16px;padding:1.2rem;cursor:pointer;transition:all 0.3s;text-align:center;position:relative}.project-card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(124,58,237,0.15)}.project-card.selected{border-color:var(--primary);background:rgba(124,58,237,0.05)}.card-icon{font-size:2rem;margin-bottom:0.5rem}.card-title{font-size:1rem;font-weight:700;color:var(--dark)}.card-desc{font-size:0.75rem;color:var(--gray)}.card-check{position:absolute;top:0.8rem;right:0.8rem;width:24px;height:24px;border-radius:50%;background:var(--success);color:white;display:none;align-items:center;justify-content:center;font-size:0.8rem}.project-card.selected .card-check{display:flex}.form-group{margin-bottom:1.2rem}.form-label{display:block;font-weight:600;color:var(--dark);margin-bottom:0.4rem;font-size:0.85rem}.form-select,.form-input{width:100%;padding:0.8rem;border:2px solid #E2E8F0;border-radius:10px;font-size:1rem;font-family:inherit}.form-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem}.range-container{margin-bottom:1.2rem}.range-header{display:flex;justify-content:space-between;margin-bottom:0.4rem}.range-value{background:var(--primary);color:white;padding:0.3rem 0.8rem;border-radius:50px;font-weight:700;font-size:0.85rem}input[type="range"]{width:100%;height:8px;border-radius:4px;background:#E2E8F0;-webkit-appearance:none}input[type="range"]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:var(--primary);cursor:pointer}.option-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0.6rem}.option-item{display:flex;align-items:center;gap:0.6rem;padding:0.8rem;background:var(--light);border-radius:10px;cursor:pointer;border:2px solid transparent}.option-item:hover{background:rgba(124,58,237,0.05)}.option-item.checked{border-color:var(--primary);background:rgba(124,58,237,0.08)}.option-checkbox{width:20px;height:20px;border-radius:5px;border:2px solid #CBD5E1;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:0.7rem}.option-item.checked .option-checkbox{background:var(--primary);border-color:var(--primary);color:white}.option-content{flex:1}.option-title{font-weight:600;color:var(--dark);font-size:0.85rem}.option-desc{font-size:0.7rem;color:var(--gray)}.option-price{font-weight:700;color:var(--primary);font-size:0.8rem}.mat-price{font-size:0.65rem;color:var(--success);display:block}.section-header{display:flex;align-items:center;gap:0.5rem;margin:1.5rem 0 0.8rem;padding-bottom:0.5rem;border-bottom:2px solid var(--light)}.section-icon{width:32px;height:32px;background:var(--primary);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1rem;color:white}.section-title{font-size:0.95rem;font-weight:700;color:var(--dark)}.info-box{background:rgba(124,58,237,0.1);border-left:4px solid var(--primary);padding:0.8rem;border-radius:0 10px 10px 0;margin-bottom:1rem}.info-title{font-weight:700;color:var(--primary);font-size:0.85rem}.info-text{font-size:0.75rem;color:var(--gray)}.sto-box{background:rgba(0,51,102,0.1);border-left:4px solid var(--sto);padding:0.8rem;border-radius:0 10px 10px 0;margin-bottom:1rem}.sto-title{font-weight:700;color:var(--sto);font-size:0.85rem}.warning-box{background:rgba(234,88,12,0.1);border-left:4px solid var(--orange);padding:0.8rem;border-radius:0 10px 10px 0;margin-bottom:1rem}.warning-title{font-weight:700;color:var(--orange);font-size:0.85rem}.q-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0.6rem;margin-bottom:1rem}@media(max-width:600px){.q-grid{grid-template-columns:repeat(2,1fr)}}.q-card{background:var(--light);border:3px solid transparent;border-radius:12px;padding:0.8rem;cursor:pointer;text-align:center}.q-card.selected{border-color:var(--primary);background:rgba(124,58,237,0.08)}.q-level{font-size:1.3rem;font-weight:900;color:var(--primary)}.q-name{font-size:0.7rem;font-weight:600;color:var(--dark)}.q-use{font-size:0.6rem;color:var(--gray)}.q-price{font-size:0.75rem;font-weight:700;color:var(--success);margin-top:0.2rem}.summary-box{background:var(--dark);border-radius:20px;padding:1.5rem;color:white;margin-bottom:1rem}.summary-title{font-size:1.2rem;font-weight:800;color:var(--gold);margin-bottom:1rem}.summary-section{margin-bottom:1rem}.summary-section-title{font-size:0.75rem;color:#A78BFA;text-transform:uppercase;margin-bottom:0.4rem}.summary-item{display:flex;justify-content:space-between;padding:0.3rem 0;border-bottom:1px solid rgba(255,255,255,0.1);font-size:0.8rem}.summary-totals{background:rgba(255,255,255,0.1);border-radius:12px;padding:1rem;margin-top:1rem}.summary-row{display:flex;justify-content:space-between;padding:0.3rem 0;font-size:0.85rem}.summary-row.big{font-size:1.3rem;font-weight:900;color:var(--gold);padding-top:0.6rem;border-top:2px solid var(--gold);margin-top:0.3rem}.rabatt-badge{background:var(--gold);color:var(--dark);padding:0.8rem;border-radius:12px;text-align:center;margin:1rem 0;font-weight:700}.rabatt-badge span{display:block;font-size:1.1rem;font-weight:900}.disclaimer-box{background:rgba(234,88,12,0.15);border:2px solid var(--orange);border-radius:12px;padding:1rem;margin:1rem 0}.disclaimer-title{font-weight:800;color:var(--orange);font-size:0.85rem}.disclaimer-text{font-size:0.75rem;color:var(--dark)}.material-table{width:100%;border-collapse:collapse;margin:0.8rem 0;font-size:0.75rem}.material-table th{background:var(--sto);color:white;padding:0.5rem;text-align:left}.material-table td{padding:0.4rem;border-bottom:1px solid #E2E8F0}.contact-box{background:white;border-radius:16px;padding:1.2rem;text-align:center;border:2px solid var(--light)}.contact-title{font-size:1.1rem;font-weight:800;color:var(--dark)}.contact-buttons{display:flex;gap:0.6rem;flex-wrap:wrap;justify-content:center;margin-top:1rem}.btn-contact{flex:1;min-width:100px;max-width:150px;padding:0.7rem;border-radius:10px;text-decoration:none;font-weight:700;display:flex;align-items:center;justify-content:center;gap:0.3rem;font-size:0.8rem}.btn-call{background:var(--success);color:white}.btn-whatsapp{background:#25D366;color:white}.btn-email{background:var(--primary);color:white}.wizard-buttons{display:flex;justify-content:space-between;gap:1rem;padding:1.5rem 2rem;border-top:2px solid var(--light);background:#FAFBFC}.btn{padding:0.8rem 1.5rem;border:none;border-radius:50px;font-size:0.9rem;font-weight:700;cursor:pointer;font-family:inherit}.btn-secondary{background:var(--light);color:var(--dark)}.btn-primary{background:var(--primary);color:white;flex:1;max-width:220px}.btn-success{background:var(--success);color:white;flex:1;max-width:220px}footer{background:var(--dark);color:rgba(255,255,255,0.8);padding:2rem 2rem 1rem}.footer-content{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem;margin-bottom:1.5rem}.footer-section h3{color:var(--gold);margin-bottom:0.8rem;font-size:0.9rem}.footer-section ul{list-style:none}.footer-section a{color:rgba(255,255,255,0.8);text-decoration:none;font-size:0.8rem}.footer-bottom{border-top:1px solid rgba(255,255,255,0.1);padding-top:1rem;text-align:center;font-size:0.75rem}@media(max-width:768px){.nav-links{display:none}.hero h1{font-size:1.8rem}.wizard-buttons{flex-direction:column}.form-row{grid-template-columns:1fr}.option-grid{grid-template-columns:1fr}.contact-buttons{flex-direction:column}.btn-contact{max-width:100%}.mode-toggle{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><nav><div class="logo"><div class="logo-icon">🎨</div><div class="logo-text">P&N GEBÄUDESERVICE</div></div><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="leistungen.html">Leistungen</a></li><li><a href="kontakt.html">Kontakt</a></li></ul><a href="angebot.html" class="cta-header">Angebot</a></nav></header>
+<div class="promo-banner">🎨 <strong>Profi-Qualität:</strong> Sto Premium-Materialien • Wählen Sie: Nur Arbeit oder Komplett mit Material!</div>
+<section class="hero"><div class="hero-icon">🎨</div><h1>Renovierung & Ausbau <span>ULTRA</span></h1><p>Maler • Trockenbau • Böden. Wählen Sie: NUR ARBEIT oder KOMPLETT mit Sto Profi-Materialien!</p><div class="hero-badges"><div class="badge">✓ Malerarbeiten</div><div class="badge">✓ Trockenbau</div><div class="badge">✓ Bodenbeläge</div><div class="badge badge-sto">★ Sto Materialien</div><div class="badge badge-gold">★ Q1-Q4 Qualität</div></div></section>
+
+<div class="calc-wrapper"><div class="calc-container">
+<div class="calc-header"><h2>🎨 ULTRA Renovierungsrechner</h2><p>NUR ARBEIT oder KOMPLETT mit Material</p></div>
+<div class="progress-bar"><div class="progress-steps"><div class="progress-line" id="progressLine"></div><div class="progress-step active"><div class="step-circle">1</div><div class="step-label">Modus</div></div><div class="progress-step"><div class="step-circle">2</div><div class="step-label">Projekt</div></div><div class="progress-step"><div class="step-circle">3</div><div class="step-label">Raum</div></div><div class="progress-step"><div class="step-circle">4</div><div class="step-label">Details</div></div><div class="progress-step"><div class="step-circle">5</div><div class="step-label">Ergebnis</div></div></div></div>
+<div class="wizard-content" id="wizardContent"></div>
+<div class="wizard-buttons"><button class="btn btn-secondary" id="prevBtn" onclick="prevStep()" style="display:none">← Zurück</button><button class="btn btn-primary" id="nextBtn" onclick="nextStep()">Weiter →</button><button class="btn btn-success" id="finishBtn" onclick="resetCalc()" style="display:none">🔄 Neu</button></div>
+</div></div>
+
+<footer><div class="footer-content"><div class="footer-section"><h3>P&N Garten und Reinigung</h3><p>Martinstraße 2a, 68642 Bürstadt</p><p><strong>Inhaber:</strong> Paul Zuga</p></div><div class="footer-section"><h3>Kontakt</h3><p><a href="tel:+491747021338" style="color:var(--gold)">+49 174 7021338</a></p><p><a href="mailto:info@pn-garten-und-reinigung.com">info@pn-garten-und-reinigung.com</a></p></div><div class="footer-section"><h3>Leistungen</h3><ul><li><a href="terrasse.html">Terrassen & Zaun</a></li><li><a href="reinigung.html">Reinigung</a></li><li><a href="montage.html">Montage</a></li></ul></div><div class="footer-section"><h3>Rechtliches</h3><ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li></ul></div></div><div class="footer-bottom"><p>© 2026 P&N • Sto ist eine Marke der Sto SE & Co. KGaA</p></div></footer>
+
+<script>
+let step=1;
+const S={
+    mode:'komplett', // 'arbeit' oder 'komplett'
+    projekt:[],wohnflaeche:80,wandflaeche:0,raumhoehe:2.5,raeume:4,fenster:6,tueren:5,
+    moebel:'wenig',alteTapete:1,alteAnstrich:0,risse:0,loecherViel:0,schimmel:0,
+    abdeckenBoden:1,abdeckenMoebel:1,
+    spachtelQ:'Q2',
+    oberflaeche:'streichen',stoFarbe:'in',anzahlAnstriche:2,tapeteTyp:'vlies',deckeStreichen:1,
+    tbWandNeu:0,tbDeckeAbh:0,tbDaemmung:1,
+    bodenTyp:'keine',altBodenEntf:0,sockelleisten:0,
+    fensterLack:0,tuerenLack:0,endreinigung:0,entsorgung:0
+};
+
+// ARBEITSPREISE (nur Arbeit, -10% unter Markt)
+const ARB={moebelWenig:4,moebelViel:6,moebelKomplett:8,abdeckBoden:2,abdeckMoebel:1.5,tapeteEntf:5,anstrichEntf:4,risseRep:6,loecherRep:3,schimmelBeh:18,spachtelQ1:8,spachtelQ2:13,spachtelQ3:22,spachtelQ4:36,grundieren:3,streichenWand:7,streichenDecke:9,tapRaufaser:8,tapVlies:11,tapGlas:14,tbWand:38,tbDecke:48,tbDaemm:8,altBodenEntf:8,bodenLaminat:18,bodenVinyl:22,bodenPVC:15,sockel:6,fensterLack:35,tuerLack:45,endrein:3,entsor:180};
+
+// STO MATERIALPREISE (real recherchiert)
+const STO={
+    farben:{
+        basic:{n:'StoColor Basic',p:4.20,v:0.14,d:'Einstiegsfarbe, gute Qualität'},
+        in:{n:'StoColor In',p:4.36,v:0.14,d:'Deutschlands beliebteste Profi-Innenfarbe'},
+        rapid:{n:'StoColor Rapid Ultramatt',p:14.74,v:0.12,d:'Einschicht, höchste Deckkraft'},
+        sil:{n:'StoColor Sil In',p:9.50,v:0.13,d:'Silikatfarbe, natürlicher Schimmelschutz'},
+        titanium:{n:'StoColor Titanium',p:9.40,v:0.12,d:'Premium, Nassabrieb 1'}
+    },
+    tapeten:{vlies:{n:'StoTap Pro 100S',p:78.54,m2:50},glas:{n:'StoTap Glasgewebe',p:2.80}},
+    grund:{n:'StoPrim Plex',p:5.80,v:0.12}
+};
+
+// ANDERE MATERIALPREISE
+const MAT={
+    raufaser:0.80,folie:0.15,vlies:0.45,kleister:0.15,klebb:0.08,
+    spachtelKg:1.35,
+    gk:4.50,profil:4,daemm:5.50,schr:0.03,
+    laminat:12,vinyl:22,pvc:8,tritt:2.50,sockel:2.80
+};
+
+const steps={
+1:()=>`<h2 class="step-title">Wie möchten Sie kalkulieren?</h2><p class="step-subtitle">Wählen Sie Ihren Berechnungsmodus</p>
+<div class="mode-toggle">
+    <div class="mode-card arbeit ${S.mode==='arbeit'?'selected':''}" onclick="S.mode='arbeit';render()">
+        <div class="mode-icon">🔧</div>
+        <div class="mode-title">NUR ARBEIT</div>
+        <div class="mode-desc">Sie stellen das Material selbst<br>Wir liefern Arbeit + Werkzeug</div>
+        <div class="mode-badge">Günstiger Einstieg</div>
+    </div>
+    <div class="mode-card komplett ${S.mode==='komplett'?'selected':''}" onclick="S.mode='komplett';render()">
+        <div class="mode-icon">📦</div>
+        <div class="mode-title">KOMPLETT</div>
+        <div class="mode-desc">Arbeit + Sto Profi-Material<br>Alles aus einer Hand</div>
+        <div class="mode-badge">★ Empfohlen</div>
+    </div>
+</div>
+
+${S.mode==='arbeit'?`
+<div class="info-box"><div class="info-title">🔧 NUR ARBEIT - So funktioniert's:</div><div class="info-text">
+• Sie kaufen alle Materialien selbst (Farbe, Tapete, Spachtelmasse, etc.)<br>
+• Wir bringen professionelles Werkzeug mit<br>
+• Sie sparen die Material-Marge<br>
+• Ideal wenn Sie bereits Material haben oder selbst einkaufen möchten</div></div>
+`:`
+<div class="sto-box"><div class="sto-title">📦 KOMPLETT MIT STO MATERIAL - Ihre Vorteile:</div><div class="info-text">
+• <strong>Sto Profi-Qualität</strong> - Deutschlands führende Malermarke<br>
+• Materialpreise basieren auf aktuellen <strong>Sto-Listenpreisen</strong><br>
+• Wir kümmern uns um Einkauf und Lieferung<br>
+• Alle Mengen mit <strong>10% Reserve</strong> kalkuliert<br>
+• <strong>Materialaufstellung</strong> mit genauen Mengen</div></div>
+`}
+
+<div class="warning-box"><div class="warning-title">⚠️ Wichtiger Hinweis</div><div class="info-text">
+${S.mode==='arbeit'?'Bei NUR ARBEIT sind keine Materialkosten enthalten. Bitte stellen Sie sicher, dass alle Materialien vor Arbeitsbeginn vorhanden sind.':'Materialpreise sind Richtwerte basierend auf Sto-Listenpreisen. Der endgültige Preis wird nach Besichtigung bestätigt.'}
+</div></div>`,
+
+2:()=>`<h2 class="step-title">Was möchten Sie renovieren?</h2><p class="step-subtitle">Wählen Sie alle zutreffenden Bereiche</p>
+<div class="project-grid">
+${[['maler','🎨','Malerarbeiten','Streichen, Tapezieren, Spachteln'],['trockenbau','🏗️','Trockenbau','Wände, Decken, Dämmung'],['boden','🪵','Bodenbeläge','Laminat, Vinyl, PVC']].map(([k,i,t,d])=>`<div class="project-card ${S.projekt.includes(k)?'selected':''}" onclick="toggleProj('${k}')"><div class="card-check">✓</div><div class="card-icon">${i}</div><div class="card-title">${t}</div><div class="card-desc">${d}</div></div>`).join('')}
+</div>
+
+<div class="info-box" style="margin-top:1.5rem"><div class="info-title">📋 Ihr gewählter Modus: ${S.mode==='arbeit'?'🔧 NUR ARBEIT':'📦 KOMPLETT MIT MATERIAL'}</div><div class="info-text">${S.mode==='arbeit'?'Es werden nur Arbeitskosten berechnet. Material stellen Sie selbst.':'Arbeit + Sto Material wird berechnet.'}</div></div>`,
+
+3:()=>`<h2 class="step-title">Raumdaten eingeben</h2><p class="step-subtitle">Größe und Details</p>
+<div class="range-container"><div class="range-header"><label class="form-label">Wohnfläche</label><span class="range-value" id="wfV">${S.wohnflaeche} m²</span></div>
+<input type="range" min="20" max="300" value="${S.wohnflaeche}" oninput="S.wohnflaeche=+this.value;upWand();document.getElementById('wfV').textContent=this.value+' m²'"></div>
+<div class="form-row">
+<div class="form-group"><label class="form-label">Raumhöhe (m)</label><select class="form-select" onchange="S.raumhoehe=+this.value;upWand()">${[2.3,2.4,2.5,2.6,2.7,2.8,3.0,3.2].map(h=>`<option value="${h}" ${S.raumhoehe===h?'selected':''}>${h.toFixed(1)} m</option>`).join('')}</select></div>
+<div class="form-group"><label class="form-label">Anzahl Räume</label><select class="form-select" onchange="S.raeume=+this.value;upWand()">${[1,2,3,4,5,6,7,8,9,10].map(n=>`<option value="${n}" ${S.raeume===n?'selected':''}>${n}</option>`).join('')}</select></div>
+</div>
+<div class="form-row">
+<div class="form-group"><label class="form-label">Anzahl Fenster</label><select class="form-select" onchange="S.fenster=+this.value;upWand()">${[0,2,4,6,8,10,12,14].map(n=>`<option value="${n}" ${S.fenster===n?'selected':''}>${n}</option>`).join('')}</select></div>
+<div class="form-group"><label class="form-label">Anzahl Türen</label><select class="form-select" onchange="S.tueren=+this.value;upWand()">${[0,2,3,4,5,6,7,8].map(n=>`<option value="${n}" ${S.tueren===n?'selected':''}>${n}</option>`).join('')}</select></div>
+</div>
+<div class="info-box"><div class="info-title">📐 Berechnete Flächen</div><div class="info-text"><strong>Wandfläche:</strong> ca. ${S.wandflaeche} m² • <strong>Deckenfläche:</strong> ${S.wohnflaeche} m²</div></div>`,
+
+4:()=>`<h2 class="step-title">Details & Optionen</h2><p class="step-subtitle">Modus: ${S.mode==='arbeit'?'🔧 NUR ARBEIT':'📦 KOMPLETT MIT MATERIAL'}</p>
+
+<div class="section-header"><div class="section-icon">🪑</div><div class="section-title">Möbel im Raum</div></div>
+<div class="option-grid">${[['keine','Leer','Keine Möbel','inkl.'],['wenig','Wenige','Leicht verschiebbar','+4€/m²'],['viel','Viele','Aufwendig','+6€/m²'],['komplett','Möbliert','Komplett räumen','+8€/m²']].map(([k,t,d,p])=>`<div class="option-item ${S.moebel===k?'checked':''}" onclick="S.moebel='${k}';render()"><div class="option-checkbox">${S.moebel===k?'✓':''}</div><div class="option-content"><div class="option-title">${t}</div><div class="option-desc">${d}</div></div><div class="option-price">${p}</div></div>`).join('')}</div>
+
+<div class="section-header"><div class="section-icon">🛡️</div><div class="section-title">Schutz & Abdeckung</div></div>
+<div class="option-grid">
+<div class="option-item ${S.abdeckenBoden?'checked':''}" onclick="S.abdeckenBoden=S.abdeckenBoden?0:1;render()"><div class="option-checkbox">${S.abdeckenBoden?'✓':''}</div><div class="option-content"><div class="option-title">Boden abdecken</div><div class="option-desc">Folie + Vlies</div></div><div class="option-price">2€/m²${S.mode==='komplett'?'<span class="mat-price">+0,60€/m² Mat.</span>':''}</div></div>
+<div class="option-item ${S.abdeckenMoebel?'checked':''}" onclick="S.abdeckenMoebel=S.abdeckenMoebel?0:1;render()"><div class="option-checkbox">${S.abdeckenMoebel?'✓':''}</div><div class="option-content"><div class="option-title">Möbel abdecken</div><div class="option-desc">Schutzfolie</div></div><div class="option-price">1,50€/m²${S.mode==='komplett'?'<span class="mat-price">+0,20€/m² Mat.</span>':''}</div></div>
+</div>
+
+<div class="section-header"><div class="section-icon">🔨</div><div class="section-title">Untergrund vorbereiten</div></div>
+<div class="option-grid">
+<div class="option-item ${S.alteTapete?'checked':''}" onclick="S.alteTapete=S.alteTapete?0:1;render()"><div class="option-checkbox">${S.alteTapete?'✓':''}</div><div class="option-content"><div class="option-title">Alte Tapete entfernen</div><div class="option-desc">Ablösen + Entsorgen</div></div><div class="option-price">5€/m²</div></div>
+<div class="option-item ${S.alteAnstrich?'checked':''}" onclick="S.alteAnstrich=S.alteAnstrich?0:1;render()"><div class="option-checkbox">${S.alteAnstrich?'✓':''}</div><div class="option-content"><div class="option-title">Alten Anstrich entf.</div><div class="option-desc">Abblätternde Farbe</div></div><div class="option-price">4€/m²</div></div>
+<div class="option-item ${S.risse?'checked':''}" onclick="S.risse=S.risse?0:1;render()"><div class="option-checkbox">${S.risse?'✓':''}</div><div class="option-content"><div class="option-title">Risse reparieren</div></div><div class="option-price">6€/m²</div></div>
+<div class="option-item ${S.loecherViel?'checked':''}" onclick="S.loecherViel=S.loecherViel?0:1;render()"><div class="option-checkbox">${S.loecherViel?'✓':''}</div><div class="option-content"><div class="option-title">Viele Bohrlöcher</div></div><div class="option-price">3€/m²</div></div>
+<div class="option-item ${S.schimmel?'checked':''}" onclick="S.schimmel=S.schimmel?0:1;render()"><div class="option-checkbox">${S.schimmel?'✓':''}</div><div class="option-content"><div class="option-title">Schimmelbehandlung</div></div><div class="option-price">18€/m²</div></div>
+</div>
+
+${S.projekt.includes('maler')?`
+<div class="section-header"><div class="section-icon">⭐</div><div class="section-title">Spachtelqualität (Q1-Q4)</div></div>
+<div class="q-grid">${[['Q1','Grund','Für Fliesen',8],['Q2','Standard','Raufaser',13],['Q3','Sonder','Feine Tapeten',22],['Q4','Premium','Glatte Flächen',36]].map(([q,n,u,p])=>`<div class="q-card ${S.spachtelQ===q?'selected':''}" onclick="S.spachtelQ='${q}';render()"><div class="q-level">${q}</div><div class="q-name">${n}</div><div class="q-use">${u}</div><div class="q-price">${p}€/m² Arb.</div></div>`).join('')}</div>
+
+<div class="section-header"><div class="section-icon">🎨</div><div class="section-title">Oberflächengestaltung</div></div>
+<div class="option-grid">${[['streichen','Nur Streichen','Wandfarbe'],['tapete','Nur Tapete','Tapezieren'],['beide','Tapete + Streichen','Vlies + Überstreichen']].map(([k,t,d])=>`<div class="option-item ${S.oberflaeche===k?'checked':''}" onclick="S.oberflaeche='${k}';render()"><div class="option-checkbox">${S.oberflaeche===k?'✓':''}</div><div class="option-content"><div class="option-title">${t}</div><div class="option-desc">${d}</div></div></div>`).join('')}</div>
+
+${S.oberflaeche!=='tapete'&&S.mode==='komplett'?`
+<div class="section-header"><div class="section-icon">🪣</div><div class="section-title">Sto Wandfarbe wählen</div></div>
+<div class="sto-box"><div class="sto-title">🏆 Sto Profi-Farben - Listenpreise</div></div>
+${Object.entries(STO.farben).map(([k,f])=>`<div class="option-item ${S.stoFarbe===k?'checked':''}" onclick="S.stoFarbe='${k}';render()"><div class="option-checkbox">${S.stoFarbe===k?'✓':''}</div><div class="option-content"><div class="option-title">${f.n}</div><div class="option-desc">${f.d}</div></div><div class="option-price">${f.p.toFixed(2)}€/l<span class="mat-price">${f.v} l/m²</span></div></div>`).join('')}
+`:''}
+
+<div class="form-group" style="margin-top:1rem"><label class="form-label">Anzahl Anstriche</label><select class="form-select" onchange="S.anzahlAnstriche=+this.value" style="max-width:180px"><option value="1" ${S.anzahlAnstriche===1?'selected':''}>1 Anstrich</option><option value="2" ${S.anzahlAnstriche===2?'selected':''}>2 Anstriche (Standard)</option><option value="3" ${S.anzahlAnstriche===3?'selected':''}>3 Anstriche</option></select></div>
+
+${S.oberflaeche!=='streichen'?`
+<div class="section-header"><div class="section-icon">📜</div><div class="section-title">Tapete wählen</div></div>
+${[['raufaser','Raufaser Standard','Klassisch',S.mode==='komplett'?'Arb. 8€ + Mat. 0,80€/m²':'8€/m²'],['vlies','StoTap Pro Malervlies','Sto Profi',S.mode==='komplett'?'Arb. 11€ + Mat. 1,57€/m²':'11€/m²'],['glas','StoTap Glasgewebe','Extrem robust',S.mode==='komplett'?'Arb. 14€ + Mat. 2,80€/m²':'14€/m²']].map(([k,t,d,p])=>`<div class="option-item ${S.tapeteTyp===k?'checked':''}" onclick="S.tapeteTyp='${k}';render()"><div class="option-checkbox">${S.tapeteTyp===k?'✓':''}</div><div class="option-content"><div class="option-title">${t}</div><div class="option-desc">${d}</div></div><div class="option-price">${p}</div></div>`).join('')}
+`:''}
+
+<div class="option-item ${S.deckeStreichen?'checked':''}" onclick="S.deckeStreichen=S.deckeStreichen?0:1;render()" style="margin-top:1rem"><div class="option-checkbox">${S.deckeStreichen?'✓':''}</div><div class="option-content"><div class="option-title">Decke streichen</div><div class="option-desc">${S.wohnflaeche} m²</div></div><div class="option-price">9€/m² Arb.</div></div>
+`:''}
+
+${S.projekt.includes('trockenbau')?`
+<div class="section-header"><div class="section-icon">🏗️</div><div class="section-title">Trockenbau</div></div>
+<div class="form-row">
+<div class="form-group"><label class="form-label">Neue Wände (m²)</label><input type="number" class="form-input" value="${S.tbWandNeu}" min="0" max="200" onchange="S.tbWandNeu=+this.value"></div>
+<div class="form-group"><label class="form-label">Decke abhängen (m²)</label><input type="number" class="form-input" value="${S.tbDeckeAbh}" min="0" max="200" onchange="S.tbDeckeAbh=+this.value"></div>
+</div>
+<div class="option-item ${S.tbDaemmung?'checked':''}" onclick="S.tbDaemmung=S.tbDaemmung?0:1;render()"><div class="option-checkbox">${S.tbDaemmung?'✓':''}</div><div class="option-content"><div class="option-title">Mit Dämmung</div><div class="option-desc">Mineralwolle 60mm</div></div><div class="option-price">+8€/m² Arb.${S.mode==='komplett'?'<span class="mat-price">+5,50€/m² Mat.</span>':''}</div></div>
+`:''}
+
+${S.projekt.includes('boden')?`
+<div class="section-header"><div class="section-icon">🪵</div><div class="section-title">Bodenbelag</div></div>
+${[['keine','Kein Boden',''],['laminat','Laminat Klick',S.mode==='komplett'?'Arb. 18€ + Mat. 12€/m²':'18€/m²'],['vinyl','Vinyl Klick',S.mode==='komplett'?'Arb. 22€ + Mat. 22€/m²':'22€/m²'],['pvc','PVC Belag',S.mode==='komplett'?'Arb. 15€ + Mat. 8€/m²':'15€/m²']].map(([k,t,p])=>`<div class="option-item ${S.bodenTyp===k?'checked':''}" onclick="S.bodenTyp='${k}';render()"><div class="option-checkbox">${S.bodenTyp===k?'✓':''}</div><div class="option-content"><div class="option-title">${t}</div></div><div class="option-price">${p}</div></div>`).join('')}
+${S.bodenTyp!=='keine'?`
+<div class="option-item ${S.altBodenEntf?'checked':''}" onclick="S.altBodenEntf=S.altBodenEntf?0:1;render()"><div class="option-checkbox">${S.altBodenEntf?'✓':''}</div><div class="option-content"><div class="option-title">Alten Boden entfernen</div></div><div class="option-price">8€/m²</div></div>
+<div class="option-item ${S.sockelleisten?'checked':''}" onclick="S.sockelleisten=S.sockelleisten?0:1;render()"><div class="option-checkbox">${S.sockelleisten?'✓':''}</div><div class="option-content"><div class="option-title">Sockelleisten</div><div class="option-desc">ca. ${Math.round(Math.sqrt(S.wohnflaeche)*4)} lfm</div></div><div class="option-price">6€/lfm${S.mode==='komplett'?'<span class="mat-price">+2,80€/lfm</span>':''}</div></div>
+`:''}
+`:''}
+
+<div class="section-header"><div class="section-icon">✨</div><div class="section-title">Extras</div></div>
+<div class="option-grid">
+<div class="option-item ${S.fensterLack?'checked':''}" onclick="S.fensterLack=S.fensterLack?0:1;render()"><div class="option-checkbox">${S.fensterLack?'✓':''}</div><div class="option-content"><div class="option-title">Fenster lackieren</div><div class="option-desc">${S.fenster} Stück</div></div><div class="option-price">35€/St</div></div>
+<div class="option-item ${S.tuerenLack?'checked':''}" onclick="S.tuerenLack=S.tuerenLack?0:1;render()"><div class="option-checkbox">${S.tuerenLack?'✓':''}</div><div class="option-content"><div class="option-title">Türen lackieren</div><div class="option-desc">${S.tueren} Stück</div></div><div class="option-price">45€/St</div></div>
+<div class="option-item ${S.endreinigung?'checked':''}" onclick="S.endreinigung=S.endreinigung?0:1;render()"><div class="option-checkbox">${S.endreinigung?'✓':''}</div><div class="option-content"><div class="option-title">Endreinigung</div></div><div class="option-price">3€/m²</div></div>
+<div class="option-item ${S.entsorgung?'checked':''}" onclick="S.entsorgung=S.entsorgung?0:1;render()"><div class="option-checkbox">${S.entsorgung?'✓':''}</div><div class="option-content"><div class="option-title">Entsorgung Container</div></div><div class="option-price">180€</div></div>
+</div>`,
+
+5:()=>renderErgebnis()
+};
+
+function renderErgebnis(){
+    const c=calc();
+    const isK=S.mode==='komplett';
+    const total=isK?(c.sA+c.sM):c.sA;
+    
+    return `<h2 class="step-title">✨ Ihre Kostenübersicht</h2>
+    <div class="info-box" style="margin-bottom:1rem"><div class="info-title">${isK?'📦 KOMPLETT MIT MATERIAL':'🔧 NUR ARBEIT'}</div><div class="info-text">${isK?'Arbeit + Sto Profi-Material inklusive':'Nur Arbeitskosten - Material stellen Sie selbst'}</div></div>
+    
+    <div class="summary-box">
+        <div class="summary-title">📋 Renovierung ${S.wohnflaeche} m² Wohnfläche</div>
+        <div style="opacity:0.8;margin-bottom:0.8rem;font-size:0.8rem">Wandfläche: ${S.wandflaeche} m² • Decke: ${S.wohnflaeche} m²</div>
+        
+        ${c.vorb.length?`<div class="summary-section"><div class="summary-section-title">🔧 Vorbereitung (Arbeit)</div>${c.vorb.map(i=>`<div class="summary-item"><span>${i.l}</span><span>${i.p.toFixed(0)}€</span></div>`).join('')}</div>`:''}
+        
+        ${c.arb.length?`<div class="summary-section"><div class="summary-section-title">👷 Arbeitsleistung</div>${c.arb.map(i=>`<div class="summary-item"><span>${i.l}</span><span>${i.p.toFixed(0)}€</span></div>`).join('')}</div>`:''}
+        
+        ${isK&&c.mat.length?`<div class="summary-section"><div class="summary-section-title">📦 Material (Sto & andere)</div>${c.mat.map(i=>`<div class="summary-item"><span>${i.l}</span><span>${i.p.toFixed(0)}€</span></div>`).join('')}</div>`:''}
+        
+        <div class="summary-totals">
+            <div class="summary-row"><span>Arbeit gesamt:</span><span>${c.sA.toFixed(0)}€</span></div>
+            ${isK?`<div class="summary-row"><span>Material gesamt:</span><span>${c.sM.toFixed(0)}€</span></div>`:''}
+            <div class="summary-row"><span>Netto:</span><span>${total.toFixed(0)}€</span></div>
+            <div class="summary-row"><span>MwSt 19%:</span><span>${(total*0.19).toFixed(0)}€</span></div>
+            <div class="summary-row big"><span>GESAMT BRUTTO:</span><span>${(total*1.19).toFixed(0)}€</span></div>
+        </div>
+        
+        ${total>=2000?`<div class="rabatt-badge">🎉 Neukunden-Rabatt -10%!<span>${((total*1.19)*0.9).toFixed(0)}€</span></div>`:''}
+    </div>
+    
+    ${isK&&c.sto.length?`<div class="sto-box"><div class="sto-title">📋 Sto Materialaufstellung</div>
+    <table class="material-table"><tr><th>Produkt</th><th>Menge</th><th>Preis</th></tr>
+    ${c.sto.map(m=>`<tr><td>${m.n}</td><td>${m.m}</td><td>${m.p.toFixed(0)}€</td></tr>`).join('')}</table></div>`:''}
+    
+    <div class="disclaimer-box"><div class="disclaimer-title">⚠️ Wichtige Hinweise</div><div class="disclaimer-text">
+    ${isK?'• Materialpreise sind Richtwerte (Sto-Listenpreise)<br>• Farbmenge mit 10% Reserve kalkuliert<br>':'• Material ist NICHT enthalten<br>• Bitte stellen Sie alle Materialien vor Arbeitsbeginn bereit<br>'}
+    • Besichtigung vor Ort empfohlen<br>• Endpreis nach Besichtigung</div></div>
+    
+    <div class="contact-box"><div class="contact-title">🎉 Kostenlose Besichtigung!</div>
+    <div class="contact-buttons">
+        <a href="tel:+491747021338" class="btn-contact btn-call">📞 Anrufen</a>
+        <a href="https://wa.me/491747021338?text=${encodeURIComponent('Renovierung '+S.wohnflaeche+'m² '+(isK?'KOMPLETT':'NUR ARBEIT')+' Anfrage')}" class="btn-contact btn-whatsapp">💬 WhatsApp</a>
+        <a href="mailto:info@pn-garten-und-reinigung.com" class="btn-contact btn-email">✉️ E-Mail</a>
+    </div></div>`;
+}
+
+function calc(){
+    let vorb=[],arb=[],mat=[],sto=[],sA=0,sM=0;
+    const wf=S.wohnflaeche,wand=S.wandflaeche;
+    const isK=S.mode==='komplett';
+    
+    // === VORBEREITUNG (immer Arbeit) ===
+    if(S.moebel==='wenig')vorb.push({l:'Möbel rücken',p:4*wf});
+    if(S.moebel==='viel')vorb.push({l:'Möbel rücken (viel)',p:6*wf});
+    if(S.moebel==='komplett')vorb.push({l:'Möbel komplett räumen',p:8*wf});
+    
+    if(S.abdeckenBoden){
+        vorb.push({l:'Boden abdecken',p:2*wf});
+        if(isK)mat.push({l:'Folie+Vlies',p:(0.15+0.45)*wf*1.1});
+    }
+    if(S.abdeckenMoebel&&S.moebel!=='keine'){
+        vorb.push({l:'Möbel abdecken',p:1.5*wf});
+        if(isK)mat.push({l:'Schutzfolie',p:0.20*wf});
+    }
+    
+    if(S.alteTapete)vorb.push({l:'Tapete entfernen',p:5*wand});
+    if(S.alteAnstrich)vorb.push({l:'Anstrich entfernen',p:4*wand});
+    if(S.risse)vorb.push({l:'Risse reparieren',p:6*wand});
+    if(S.loecherViel)vorb.push({l:'Bohrlöcher spachteln',p:3*wand});
+    if(S.schimmel)vorb.push({l:'Schimmelbehandlung',p:18*wand*0.1});
+    
+    // === MALERARBEITEN ===
+    if(S.projekt.includes('maler')){
+        const qP={Q1:8,Q2:13,Q3:22,Q4:36}[S.spachtelQ];
+        arb.push({l:`Spachteln ${S.spachtelQ}`,p:qP*wand});
+        if(isK){
+            const qV={Q1:0.3,Q2:0.5,Q3:0.8,Q4:1.2}[S.spachtelQ];
+            const spKg=wand*qV;
+            mat.push({l:`Spachtelmasse (${spKg.toFixed(0)}kg)`,p:spKg*1.35});
+            sto.push({n:'Sto-Spachtelmasse',m:`${spKg.toFixed(0)} kg`,p:spKg*1.35});
+        }
+        
+        // Grundierung
+        arb.push({l:'Grundieren',p:3*wand});
+        if(isK){
+            const grL=wand*0.12*1.1;
+            mat.push({l:`StoPrim Plex (${grL.toFixed(1)}l)`,p:grL*5.80});
+            sto.push({n:'StoPrim Plex',m:`${grL.toFixed(1)} l`,p:grL*5.80});
+        }
+        
+        // Streichen
+        if(S.oberflaeche!=='tapete'){
+            arb.push({l:`Wände streichen ${S.anzahlAnstriche}x`,p:7*wand*S.anzahlAnstriche});
+            if(isK){
+                const f=STO.farben[S.stoFarbe];
+                const fL=wand*f.v*S.anzahlAnstriche*1.1;
+                mat.push({l:`${f.n} (${fL.toFixed(1)}l)`,p:fL*f.p});
+                sto.push({n:f.n,m:`${fL.toFixed(1)} l`,p:fL*f.p});
+            }
+        }
+        
+        // Tapezieren
+        if(S.oberflaeche!=='streichen'){
+            const tP={raufaser:8,vlies:11,glas:14}[S.tapeteTyp];
+            arb.push({l:'Tapezieren',p:tP*wand});
+            if(isK){
+                if(S.tapeteTyp==='raufaser'){mat.push({l:'Raufaser',p:0.80*wand*1.1});}
+                else if(S.tapeteTyp==='vlies'){const r=Math.ceil(wand/50);mat.push({l:`StoTap Pro (${r} Rollen)`,p:r*78.54});sto.push({n:'StoTap Pro 100S',m:`${r} Rollen`,p:r*78.54});}
+                else{mat.push({l:'StoTap Glas',p:2.80*wand*1.1});sto.push({n:'StoTap Glasgewebe',m:`${wand} m²`,p:2.80*wand*1.1});}
+                mat.push({l:'Kleister',p:wand*0.15});
+            }
+        }
+        
+        // Decke
+        if(S.deckeStreichen){
+            arb.push({l:'Decke streichen',p:9*wf});
+            if(isK){
+                const f=STO.farben[S.stoFarbe];
+                const dL=wf*f.v*2*1.1;
+                mat.push({l:`${f.n} Decke (${dL.toFixed(1)}l)`,p:dL*f.p});
+                sto.push({n:`${f.n} (Decke)`,m:`${dL.toFixed(1)} l`,p:dL*f.p});
+            }
+        }
+        
+        if(isK)mat.push({l:'Malerkrepp',p:(S.fenster*8+S.tueren*12)*0.08});
+    }
+    
+    // === TROCKENBAU ===
+    if(S.projekt.includes('trockenbau')){
+        if(S.tbWandNeu>0){
+            arb.push({l:`TB-Wand (${S.tbWandNeu}m²)`,p:38*S.tbWandNeu});
+            if(isK){
+                mat.push({l:'Gipskarton',p:4.50*S.tbWandNeu*2.2});
+                mat.push({l:'Profile',p:4*S.tbWandNeu*1.5});
+                mat.push({l:'Schrauben',p:S.tbWandNeu*25*0.03});
+            }
+            if(S.tbDaemmung){
+                arb.push({l:'Dämmung',p:8*S.tbWandNeu});
+                if(isK)mat.push({l:'Mineralwolle',p:5.50*S.tbWandNeu});
+            }
+        }
+        if(S.tbDeckeAbh>0){
+            arb.push({l:`Decke abhängen (${S.tbDeckeAbh}m²)`,p:48*S.tbDeckeAbh});
+            if(isK){
+                mat.push({l:'GK-Platten Decke',p:4.50*S.tbDeckeAbh*1.1});
+                mat.push({l:'Profile + Abhänger',p:8*S.tbDeckeAbh});
+            }
+        }
+    }
+    
+    // === BODEN ===
+    if(S.projekt.includes('boden')&&S.bodenTyp!=='keine'){
+        const bf=wf;
+        if(S.altBodenEntf)arb.push({l:'Alten Boden entf.',p:8*bf});
+        const bA={laminat:18,vinyl:22,pvc:15}[S.bodenTyp];
+        const bM={laminat:12,vinyl:22,pvc:8}[S.bodenTyp];
+        arb.push({l:`${S.bodenTyp} verlegen`,p:bA*bf});
+        if(isK){
+            mat.push({l:`${S.bodenTyp}`,p:bM*bf*1.1});
+            mat.push({l:'Trittschalldämmung',p:2.50*bf});
+        }
+        if(S.sockelleisten){
+            const lfm=Math.round(Math.sqrt(bf)*4);
+            arb.push({l:'Sockelleisten',p:6*lfm});
+            if(isK)mat.push({l:'Sockelleisten',p:2.80*lfm});
+        }
+    }
+    
+    // === EXTRAS ===
+    if(S.fensterLack)arb.push({l:`${S.fenster} Fenster lackieren`,p:35*S.fenster});
+    if(S.tuerenLack)arb.push({l:`${S.tueren} Türen lackieren`,p:45*S.tueren});
+    if(S.endreinigung)arb.push({l:'Endreinigung',p:3*wf});
+    if(S.entsorgung)arb.push({l:'Entsorgung',p:180});
+    
+    sA=[...vorb,...arb].reduce((s,i)=>s+i.p,0);
+    sM=mat.reduce((s,i)=>s+i.p,0);
+    
+    return {vorb,arb,mat,sto,sA,sM};
+}
+
+function toggleProj(p){const i=S.projekt.indexOf(p);if(i>=0)S.projekt.splice(i,1);else S.projekt.push(p);render();}
+function upWand(){S.wandflaeche=Math.round(S.wohnflaeche*3-S.fenster*1.5-S.tueren*2);render();}
+function render(){document.getElementById('wizardContent').innerHTML=steps[step]();}
+function nextStep(){if(step===2&&S.projekt.length===0){alert('Bitte Projekt wählen!');return;}if(step<5){step++;updateUI();}}
+function prevStep(){if(step>1){step--;updateUI();}}
+function updateUI(){if(step===3)upWand();render();document.querySelectorAll('.progress-step').forEach((s,i)=>{s.classList.remove('active','completed');if(i<step-1)s.classList.add('completed');if(i===step-1)s.classList.add('active');});document.getElementById('progressLine').style.width=((step-1)/4*100)+'%';document.getElementById('prevBtn').style.display=step>1?'block':'none';document.getElementById('nextBtn').style.display=step<5?'block':'none';document.getElementById('finishBtn').style.display=step===5?'block':'none';}
+function resetCalc(){step=1;S.projekt=[];S.mode='komplett';S.moebel='wenig';S.alteTapete=1;S.spachtelQ='Q2';S.stoFarbe='in';updateUI();}
+document.addEventListener('DOMContentLoaded',()=>{upWand();updateUI();});
+</script>
+</body>
+</html>

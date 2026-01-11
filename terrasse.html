@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terrassenbau, Pflaster & Zaun | P&N ULTRA Kostenrechner</title>
+    <meta name="description" content="ULTRA Premium Kostenrechner für Terrassenbau, Pflasterarbeiten und Zaunbau. NUR Arbeit oder MIT Material. Transparente Preise!">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box}:root{--primary:#059669;--primary-dark:#047857;--primary-light:#10B981;--gold:#D4AF37;--dark:#0F172A;--gray:#475569;--light:#F1F5F9;--success:#10B981;--warning:#F59E0B;--orange:#EA580C}body{font-family:'Poppins',sans-serif;color:var(--gray);line-height:1.6;background:linear-gradient(135deg,#ECFDF5 0%,#D1FAE5 100%)}header{position:fixed;top:0;width:100%;background:rgba(255,255,255,0.95);backdrop-filter:blur(20px);box-shadow:0 4px 30px rgba(0,0,0,0.1);z-index:1000}nav{max-width:1400px;margin:0 auto;padding:1rem 2rem;display:flex;justify-content:space-between;align-items:center}.logo{display:flex;align-items:center;gap:0.8rem}.logo-icon{width:45px;height:45px;background:linear-gradient(135deg,var(--primary) 0%,var(--primary-dark) 100%);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;color:white}.logo-text{font-size:1.3rem;font-weight:800;color:var(--dark)}.nav-links{display:flex;gap:2rem;list-style:none}.nav-links a{text-decoration:none;color:var(--gray);font-weight:600}.cta-header{background:linear-gradient(135deg,var(--primary) 0%,var(--primary-dark) 100%);color:white;padding:0.75rem 1.5rem;border-radius:50px;text-decoration:none;font-weight:700}.promo-banner{margin-top:75px;background:var(--dark);padding:0.8rem;text-align:center;color:white}.promo-banner strong{color:var(--gold)}.hero{padding:4rem 2rem 3rem;text-align:center;background:linear-gradient(135deg,var(--primary) 0%,var(--primary-dark) 50%,var(--dark) 100%);color:white;position:relative}.hero-icon{font-size:4rem;margin-bottom:1rem}.hero h1{font-size:2.5rem;font-weight:900;margin-bottom:1rem}.hero h1 span{color:var(--gold)}.hero p{font-size:1.1rem;opacity:0.95;max-width:800px;margin:0 auto 1.5rem}.hero-badges{display:flex;gap:0.8rem;justify-content:center;flex-wrap:wrap}.badge{background:rgba(255,255,255,0.15);padding:0.5rem 1rem;border-radius:50px;font-size:0.85rem}.badge-gold{background:var(--gold);color:var(--dark);font-weight:700}.calc-wrapper{padding:3rem 1.5rem;max-width:1200px;margin:0 auto}.calc-container{background:white;border-radius:24px;box-shadow:0 25px 80px rgba(0,0,0,0.12);overflow:hidden}.calc-header{background:linear-gradient(135deg,var(--primary) 0%,var(--primary-dark) 100%);color:white;padding:2rem;text-align:center}.calc-header h2{font-size:1.8rem;font-weight:800}.progress-bar{padding:1.5rem 2rem;background:var(--light)}.progress-steps{display:flex;justify-content:space-between;position:relative}.progress-steps::before{content:'';position:absolute;top:20px;left:0;right:0;height:4px;background:#CBD5E1;border-radius:2px}.progress-line{position:absolute;top:20px;left:0;height:4px;background:var(--primary);border-radius:2px;transition:width 0.5s;z-index:1}.progress-step{position:relative;z-index:2;text-align:center;flex:1}.step-circle{width:40px;height:40px;border-radius:50%;background:white;border:4px solid #CBD5E1;display:flex;align-items:center;justify-content:center;margin:0 auto 0.5rem;font-weight:700;font-size:0.9rem;color:var(--gray)}.progress-step.active .step-circle{background:var(--primary);border-color:var(--primary);color:white;transform:scale(1.15)}.progress-step.completed .step-circle{background:var(--success);border-color:var(--success);color:white}.step-label{font-size:0.7rem;font-weight:600;color:var(--gray)}.wizard-content{padding:2.5rem;min-height:500px}.wizard-step{display:none}.wizard-step.active{display:block}.step-title{font-size:1.6rem;font-weight:800;color:var(--dark);margin-bottom:0.5rem}.step-subtitle{color:var(--gray);margin-bottom:2rem}.project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}.project-card{background:var(--light);border:3px solid transparent;border-radius:16px;padding:1.5rem;cursor:pointer;transition:all 0.3s;position:relative;overflow:hidden}.project-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--primary);transform:scaleX(0);transition:transform 0.3s}.project-card:hover{transform:translateY(-5px);box-shadow:0 15px 40px rgba(5,150,105,0.15)}.project-card:hover::before,.project-card.selected::before{transform:scaleX(1)}.project-card.selected{border-color:var(--primary);background:rgba(5,150,105,0.05)}.card-icon{font-size:2.5rem;margin-bottom:0.8rem}.card-title{font-size:1.1rem;font-weight:700;color:var(--dark)}.card-desc{font-size:0.8rem;color:var(--gray);margin:0.3rem 0}.card-price{font-weight:800;color:var(--primary)}.card-check{position:absolute;top:1rem;right:1rem;width:28px;height:28px;border-radius:50%;background:var(--success);color:white;display:none;align-items:center;justify-content:center}.project-card.selected .card-check{display:flex}.form-group{margin-bottom:1.5rem}.form-label{display:block;font-weight:600;color:var(--dark);margin-bottom:0.6rem}.form-select,.form-input{width:100%;padding:1rem;border:2px solid #E2E8F0;border-radius:12px;font-size:1rem;font-family:inherit}.form-select:focus,.form-input:focus{outline:none;border-color:var(--primary)}.form-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem}.range-container{margin-bottom:1.5rem}.range-header{display:flex;justify-content:space-between;margin-bottom:0.8rem}.range-value{background:var(--primary);color:white;padding:0.4rem 1rem;border-radius:50px;font-weight:700}input[type="range"]{width:100%;height:8px;border-radius:4px;background:#E2E8F0;-webkit-appearance:none}input[type="range"]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:var(--primary);cursor:pointer}.option-item{display:flex;align-items:center;gap:1rem;padding:1rem;background:var(--light);border-radius:12px;cursor:pointer;margin-bottom:0.8rem;border:2px solid transparent}.option-item:hover{background:rgba(5,150,105,0.05)}.option-item.checked{border-color:var(--primary);background:rgba(5,150,105,0.08)}.option-checkbox{width:24px;height:24px;border-radius:6px;border:2px solid #CBD5E1;display:flex;align-items:center;justify-content:center;flex-shrink:0}.option-item.checked .option-checkbox{background:var(--primary);border-color:var(--primary);color:white}.option-content{flex:1}.option-title{font-weight:600;color:var(--dark)}.option-desc{font-size:0.8rem;color:var(--gray)}.option-price{font-weight:700;color:var(--primary);text-align:right;min-width:100px}.section-header{display:flex;align-items:center;gap:0.8rem;margin:2rem 0 1rem;padding-bottom:0.8rem;border-bottom:2px solid var(--light)}.section-icon{width:40px;height:40px;background:var(--primary);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;color:white}.section-title{font-size:1.1rem;font-weight:700;color:var(--dark)}.info-box{background:rgba(5,150,105,0.1);border-left:4px solid var(--primary);padding:1rem;border-radius:0 12px 12px 0;margin-bottom:1.5rem}.info-title{font-weight:700;color:var(--primary);margin-bottom:0.3rem}.info-text{font-size:0.85rem;color:var(--gray)}.warning-box{background:rgba(234,88,12,0.1);border-left:4px solid var(--orange);padding:1rem;border-radius:0 12px 12px 0;margin-bottom:1.5rem}.warning-title{font-weight:700;color:var(--orange);margin-bottom:0.3rem}.calc-mode-toggle{display:flex;gap:1rem;margin-bottom:2rem;background:var(--light);padding:0.5rem;border-radius:12px}.mode-btn{flex:1;padding:1rem;border:none;border-radius:10px;font-weight:700;cursor:pointer;font-family:inherit;font-size:1rem;transition:all 0.3s;background:transparent;color:var(--gray)}.mode-btn.active{background:var(--primary);color:white;box-shadow:0 4px 15px rgba(5,150,105,0.3)}.summary-box{background:var(--dark);border-radius:20px;padding:2rem;color:white;margin-bottom:2rem}.summary-title{font-size:1.4rem;font-weight:800;color:var(--gold);margin-bottom:1.5rem}.summary-section{margin-bottom:1.5rem}.summary-section-title{font-size:0.85rem;color:var(--primary-light);text-transform:uppercase;margin-bottom:0.8rem;display:flex;align-items:center;gap:0.5rem}.summary-item{display:flex;justify-content:space-between;padding:0.5rem 0;border-bottom:1px solid rgba(255,255,255,0.1)}.summary-totals{background:rgba(255,255,255,0.1);border-radius:12px;padding:1.5rem;margin-top:1.5rem}.summary-row{display:flex;justify-content:space-between;padding:0.5rem 0}.summary-row.big{font-size:1.6rem;font-weight:900;color:var(--gold);padding-top:1rem;border-top:2px solid var(--gold);margin-top:0.5rem}.rabatt-badge{background:var(--gold);color:var(--dark);padding:1rem;border-radius:12px;text-align:center;margin:1rem 0;font-weight:700}.rabatt-badge span{display:block;font-size:1.3rem;font-weight:900}.disclaimer-box{background:rgba(234,88,12,0.15);border:2px solid var(--orange);border-radius:12px;padding:1.5rem;margin:1.5rem 0}.disclaimer-title{font-weight:800;color:var(--orange);margin-bottom:0.5rem;display:flex;align-items:center;gap:0.5rem}.disclaimer-text{font-size:0.9rem;color:var(--dark);line-height:1.6}.contact-box{background:white;border-radius:20px;padding:2rem;text-align:center;border:2px solid var(--light)}.contact-title{font-size:1.3rem;font-weight:800;color:var(--dark);margin-bottom:0.5rem}.contact-buttons{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin-top:1.5rem}.btn-contact{flex:1;min-width:140px;max-width:200px;padding:1rem;border-radius:12px;text-decoration:none;font-weight:700;display:flex;align-items:center;justify-content:center;gap:0.5rem}.btn-call{background:var(--success);color:white}.btn-whatsapp{background:#25D366;color:white}.btn-email{background:var(--primary);color:white}.wizard-buttons{display:flex;justify-content:space-between;gap:1rem;padding:1.5rem 2rem;border-top:2px solid var(--light);background:#FAFBFC}.btn{padding:1rem 2rem;border:none;border-radius:50px;font-size:1rem;font-weight:700;cursor:pointer;font-family:inherit}.btn-secondary{background:var(--light);color:var(--dark)}.btn-primary{background:var(--primary);color:white;flex:1;max-width:280px}.btn-success{background:var(--success);color:white;flex:1;max-width:280px}footer{background:var(--dark);color:rgba(255,255,255,0.8);padding:3rem 2rem 1.5rem}.footer-content{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:2.5rem;margin-bottom:2rem}.footer-section h3{color:var(--gold);margin-bottom:1rem}.footer-section ul{list-style:none}.footer-section a{color:rgba(255,255,255,0.8);text-decoration:none}.footer-bottom{border-top:1px solid rgba(255,255,255,0.1);padding-top:1.5rem;text-align:center}@media(max-width:768px){.nav-links{display:none}.hero h1{font-size:2rem}.project-grid{grid-template-columns:1fr}.wizard-buttons{flex-direction:column}.footer-content{grid-template-columns:1fr}.contact-buttons{flex-direction:column}.btn-contact{max-width:100%}.calc-mode-toggle{flex-direction:column}}
+    </style>
+</head>
+<body>
+    <header><nav><div class="logo"><div class="logo-icon">🏗️</div><div class="logo-text">P&N GEBÄUDESERVICE</div></div><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="leistungen.html">Leistungen</a></li><li><a href="kontakt.html">Kontakt</a></li></ul><a href="angebot.html" class="cta-header">Angebot</a></nav></header>
+    <div class="promo-banner">🎉 <strong>Aktion 2026:</strong> Neukunden -10% bei Projekten über 2.000€!</div>
+    <section class="hero"><div class="hero-icon">🏗️</div><h1>Terrassen, Pflaster & Zaun <span>ULTRA</span></h1><p>Der transparenteste Kostenrechner Deutschlands! Wählen Sie: NUR ARBEIT oder KOMPLETT MIT MATERIAL. Alle Preise offen kalkuliert!</p><div class="hero-badges"><div class="badge">✓ WPC & Holz Terrassen</div><div class="badge">✓ Pflasterarbeiten</div><div class="badge">✓ Zaunbau</div><div class="badge">✓ Material optional</div><div class="badge badge-gold">★ 100% Transparent</div></div></section>
+    
+    <div class="calc-wrapper"><div class="calc-container">
+        <div class="calc-header"><h2>🧮 ULTRA Premium Außenanlagen-Rechner</h2><p>Arbeit ODER Komplett • Materialpreise vom Markt recherchiert</p></div>
+        <div class="progress-bar"><div class="progress-steps"><div class="progress-line" id="progressLine"></div><div class="progress-step active"><div class="step-circle">1</div><div class="step-label">Projekt</div></div><div class="progress-step"><div class="step-circle">2</div><div class="step-label">Details</div></div><div class="progress-step"><div class="step-circle">3</div><div class="step-label">Extras</div></div><div class="progress-step"><div class="step-circle">4</div><div class="step-label">Material</div></div><div class="progress-step"><div class="step-circle">5</div><div class="step-label">Ergebnis</div></div></div></div>
+        <div class="wizard-content" id="wizardContent"></div>
+        <div class="wizard-buttons"><button class="btn btn-secondary" id="prevBtn" onclick="prevStep()" style="display:none">← Zurück</button><button class="btn btn-primary" id="nextBtn" onclick="nextStep()">Weiter →</button><button class="btn btn-success" id="finishBtn" onclick="resetCalc()" style="display:none">🔄 Neu</button></div>
+    </div></div>
+
+    <footer><div class="footer-content"><div class="footer-section"><h3>P&N Garten und Reinigung</h3><p>Martinstraße 2a<br>68642 Bürstadt</p><p><strong>Inhaber:</strong> Paul Zuga</p></div><div class="footer-section"><h3>Kontakt</h3><p><a href="tel:+491747021338" style="color:var(--gold)">+49 174 7021338</a></p><p><a href="mailto:info@pn-garten-und-reinigung.com" style="color:var(--gold)">info@pn-garten-und-reinigung.com</a></p></div><div class="footer-section"><h3>Leistungen</h3><ul><li><a href="hausmeister.html">Hausmeisterservice</a></li><li><a href="reinigung.html">Reinigung</a></li><li><a href="garten.html">Gartenpflege</a></li><li><a href="montage.html">Montage</a></li></ul></div><div class="footer-section"><h3>Rechtliches</h3><ul><li><a href="impressum.html">Impressum</a></li><li><a href="datenschutz.html">Datenschutz</a></li><li><a href="agb.html">AGB</a></li></ul></div></div><div class="footer-bottom"><p>© 2026 P&N Garten und Reinigung</p></div></footer>
+
+    <script>
+    let step=1;
+    const S={
+        projekt:null, // terrasse, pflaster, zaun
+        mode:'arbeit', // arbeit, komplett
+        // Terrasse
+        t_flaeche:20,t_typ:'wpc_hohl',t_uk:'alu',t_schraub:'verdeckt',t_stufen:0,t_gelaender:0,
+        // Pflaster
+        p_flaeche:30,p_typ:'beton_standard',p_muster:'reihe',p_unterbau:1,p_randsteine:1,p_aushub:1,
+        // Zaun
+        z_laenge:20,z_typ:'doppelstab',z_hoehe:'120',z_tore:0,z_sichtschutz:0,z_fundament:'beton',
+        // Extras
+        extras:{beleuchtung:0,drainage:0,stufen:0,hochbeet:0,carport_anbind:0}
+    };
+    
+    // PREISE - Arbeit (pro m² oder lfm) - recherchiert und -10%
+    const ARBEIT={
+        // Terrasse Verlegung pro m²
+        t_wpc_hohl:36,t_wpc_massiv:42,t_holz_kiefer:32,t_holz_laerche:38,t_holz_bangkirai:45,
+        t_uk_wpc:12,t_uk_alu:18,t_uk_holz:10,
+        t_schraub_sicht:0,t_schraub_verdeckt:8,
+        t_stufe:85,t_gelaender:55,
+        // Pflaster pro m²
+        p_beton_standard:28,p_beton_design:35,p_klinker:42,p_naturstein:55,p_granit:65,
+        p_muster_reihe:0,p_muster_fisch:8,p_muster_kreis:15,p_muster_roemisch:12,
+        p_unterbau:25,p_randsteine:18,p_aushub:15,
+        // Zaun pro lfm
+        z_doppelstab:36,z_wpc:48,z_holz:42,z_alu:55,z_gabione:85,
+        z_h_80:0,z_h_100:0,z_h_120:0,z_h_140:5,z_h_160:8,z_h_180:12,z_h_200:18,
+        z_fund_einschlag:8,z_fund_beton:22,z_fund_streif:35,
+        z_tor_klein:180,z_tor_gross:320,z_sichtschutz:12
+    };
+    
+    // MATERIAL - Recherchierte Marktpreise (Hornbach, OBI, Baustoffhandel)
+    const MATERIAL={
+        // WPC Dielen pro m² (inkl. Verschnitt 10%)
+        t_wpc_hohl:{min:28,max:45,avg:35,name:'WPC Hohlkammer'},
+        t_wpc_massiv:{min:50,max:80,avg:62,name:'WPC Massiv'},
+        t_holz_kiefer:{min:18,max:28,avg:22,name:'Kiefer KDI'},
+        t_holz_laerche:{min:35,max:55,avg:42,name:'Sibirische Lärche'},
+        t_holz_bangkirai:{min:65,max:95,avg:78,name:'Bangkirai'},
+        // Unterkonstruktion pro m²
+        t_uk_wpc:{min:12,max:22,avg:16,name:'WPC UK-Balken'},
+        t_uk_alu:{min:25,max:45,avg:32,name:'Alu UK-System'},
+        t_uk_holz:{min:8,max:15,avg:11,name:'Holz UK-Balken'},
+        // Befestigung pro m²
+        t_clips:{min:6,max:12,avg:8,name:'Clips & Schrauben'},
+        // Pflastersteine pro m²
+        p_beton_standard:{min:12,max:25,avg:18,name:'Betonpflaster Standard'},
+        p_beton_design:{min:25,max:45,avg:32,name:'Betonpflaster Design'},
+        p_klinker:{min:35,max:65,avg:48,name:'Klinkerpflaster'},
+        p_naturstein:{min:45,max:120,avg:75,name:'Naturstein'},
+        p_granit:{min:80,max:180,avg:120,name:'Granitpflaster'},
+        // Unterbau pro m²
+        p_schotter:{min:8,max:15,avg:11,name:'Schotter & Splitt'},
+        p_sand:{min:3,max:6,avg:4,name:'Fugensand'},
+        p_randsteine:{min:8,max:18,avg:12,name:'Randsteine (lfm)'},
+        // Zaun pro lfm (inkl. Pfosten anteilig)
+        z_doppelstab:{min:22,max:40,avg:28,name:'Doppelstabmatte 6/5/6'},
+        z_wpc:{min:65,max:120,avg:85,name:'WPC Sichtschutz'},
+        z_holz:{min:35,max:75,avg:50,name:'Holzzaun'},
+        z_alu:{min:90,max:180,avg:125,name:'Aluzaun'},
+        z_gabione:{min:120,max:250,avg:170,name:'Gabione gefüllt'},
+        z_beton:{min:3,max:6,avg:4,name:'Beton für Fundament'},
+        z_sichtschutz_str:{min:3,max:8,avg:5,name:'Sichtschutzstreifen'}
+    };
+
+    const steps={
+        1:()=>`<h2 class="step-title">Was möchten Sie bauen?</h2><p class="step-subtitle">Wählen Sie Ihr Projekt</p>
+            <div class="project-grid">
+                <div class="project-card ${S.projekt==='terrasse'?'selected':''}" onclick="selProj('terrasse')">
+                    <div class="card-check">✓</div><div class="card-icon">🪵</div>
+                    <div class="card-title">Terrassenbau</div>
+                    <div class="card-desc">WPC, Holz, mit Unterkonstruktion</div>
+                    <div class="card-price">ab 36€/m² Arbeit</div>
+                </div>
+                <div class="project-card ${S.projekt==='pflaster'?'selected':''}" onclick="selProj('pflaster')">
+                    <div class="card-check">✓</div><div class="card-icon">🧱</div>
+                    <div class="card-title">Pflasterarbeiten</div>
+                    <div class="card-desc">Einfahrt, Wege, Terrasse</div>
+                    <div class="card-price">ab 28€/m² Arbeit</div>
+                </div>
+                <div class="project-card ${S.projekt==='zaun'?'selected':''}" onclick="selProj('zaun')">
+                    <div class="card-check">✓</div><div class="card-icon">🏗️</div>
+                    <div class="card-title">Zaunbau</div>
+                    <div class="card-desc">Doppelstab, WPC, Holz, Gabionen</div>
+                    <div class="card-price">ab 36€/lfm Arbeit</div>
+                </div>
+            </div>
+            <div class="calc-mode-toggle" style="margin-top:2rem">
+                <button class="mode-btn ${S.mode==='arbeit'?'active':''}" onclick="setMode('arbeit')">🔧 NUR ARBEIT<br><small>Material vom Kunden</small></button>
+                <button class="mode-btn ${S.mode==='komplett'?'active':''}" onclick="setMode('komplett')">📦 KOMPLETT<br><small>Arbeit + Material</small></button>
+            </div>
+            ${S.mode==='komplett'?`<div class="warning-box"><div class="warning-title">⚠️ Wichtiger Hinweis zu Materialpreisen</div><div class="disclaimer-text">Die Materialpreise sind <strong>Richtwerte</strong> basierend auf aktuellen Marktpreisen (Hornbach, OBI, Baustoffhandel). Der tatsächliche Preis hängt von der gewählten Qualität, Marke und Verfügbarkeit ab. Wir empfehlen, das Material gemeinsam auszuwählen und den Preis beim Händler zu bestätigen.</div></div>`:''}`,
+
+        2:()=>{
+            if(S.projekt==='terrasse') return renderTerrasse();
+            if(S.projekt==='pflaster') return renderPflaster();
+            if(S.projekt==='zaun') return renderZaun();
+            return '<p>Bitte wählen Sie zuerst ein Projekt.</p>';
+        },
+
+        3:()=>`<h2 class="step-title">Zusatzoptionen</h2><p class="step-subtitle">Extras für Ihr Projekt</p>
+            ${S.projekt==='terrasse'?`
+                <div class="section-header"><div class="section-icon">🪜</div><div class="section-title">Treppen & Geländer</div></div>
+                <div class="form-row">
+                    <div class="form-group"><label class="form-label">Stufen (Stück)</label>
+                        <select class="form-select" onchange="S.t_stufen=+this.value">${[0,1,2,3,4,5,6].map(n=>`<option value="${n}" ${S.t_stufen===n?'selected':''}>${n} Stufen ${n>0?'(+'+n*85+'€)':''}</option>`).join('')}</select>
+                    </div>
+                    <div class="form-group"><label class="form-label">Geländer (lfm)</label>
+                        <input type="number" class="form-input" value="${S.t_gelaender}" min="0" max="50" onchange="S.t_gelaender=+this.value">
+                        <small style="color:var(--gray)">55€/lfm Arbeit</small>
+                    </div>
+                </div>
+            `:''}
+            ${S.projekt==='zaun'?`
+                <div class="section-header"><div class="section-icon">🚪</div><div class="section-title">Tore & Türen</div></div>
+                <div class="form-row">
+                    <div class="form-group"><label class="form-label">Gartentore (1m breit)</label>
+                        <select class="form-select" onchange="S.z_tore=+this.value">${[0,1,2,3].map(n=>`<option value="${n}" ${S.z_tore===n?'selected':''}>${n} Tore ${n>0?'(+'+n*180+'€)':''}</option>`).join('')}</select>
+                    </div>
+                    <div class="form-group"><label class="form-label">Einfahrtstor (2-flügelig)</label>
+                        <select class="form-select" id="z_einfahrt"><option value="0">Keins</option><option value="1">1 Stück (+320€)</option></select>
+                    </div>
+                </div>
+                ${S.z_typ==='doppelstab'?`<div class="option-item ${S.z_sichtschutz?'checked':''}" onclick="S.z_sichtschutz=S.z_sichtschutz?0:1;render()"><div class="option-checkbox">${S.z_sichtschutz?'✓':''}</div><div class="option-content"><div class="option-title">Sichtschutzstreifen einflechten</div><div class="option-desc">PVC Streifen für Privatsphäre</div></div><div class="option-price">+12€/lfm</div></div>`:''}
+            `:''}
+            <div class="section-header"><div class="section-icon">✨</div><div class="section-title">Allgemeine Extras</div></div>
+            ${renderExtras()}`,
+
+        4:()=>`<h2 class="step-title">${S.mode==='arbeit'?'Zusammenfassung':'Material auswählen'}</h2>
+            ${S.mode==='komplett'?`
+                <div class="warning-box"><div class="warning-title">💡 Transparenz bei Materialpreisen</div>
+                <div class="disclaimer-text">Wir zeigen Ihnen die <strong>Preisspanne</strong> (Min-Max) aus unserer Marktrecherche. Der Durchschnittspreis dient als Kalkulationsgrundlage. <strong>Empfehlung:</strong> Wählen Sie das Material gemeinsam mit uns beim Händler aus!</div></div>
+                ${renderMaterialAuswahl()}
+            `:`
+                <div class="info-box"><div class="info-title">🔧 Nur Arbeitsleistung</div>
+                <div class="info-text">Sie stellen das Material selbst. Wir bringen Werkzeug und Know-how!</div></div>
+                <p style="color:var(--gray)">Im nächsten Schritt sehen Sie die Kostenübersicht.</p>
+            `}`,
+
+        5:()=>renderErgebnis()
+    };
+
+    function renderTerrasse(){
+        return `<h2 class="step-title">Ihre Terrasse</h2><p class="step-subtitle">Material und Größe</p>
+            <div class="range-container"><div class="range-header"><label class="form-label">Fläche</label><span class="range-value" id="t_flaecheV">${S.t_flaeche} m²</span></div>
+            <input type="range" min="5" max="150" value="${S.t_flaeche}" oninput="S.t_flaeche=+this.value;document.getElementById('t_flaecheV').textContent=this.value+' m²'"></div>
+            
+            <div class="section-header"><div class="section-icon">🪵</div><div class="section-title">Belag (Dielen)</div></div>
+            ${[['wpc_hohl','WPC Hohlkammer','Günstig, pflegeleicht','36€/m² Arbeit'],
+               ['wpc_massiv','WPC Massiv','Premium, langlebig','42€/m² Arbeit'],
+               ['holz_kiefer','Kiefer KDI','Klassik, imprägniert','32€/m² Arbeit'],
+               ['holz_laerche','Sibirische Lärche','Edel, haltbar','38€/m² Arbeit'],
+               ['holz_bangkirai','Bangkirai Hartholz','Premium Tropenholz','45€/m² Arbeit']
+            ].map(([k,t,d,p])=>`<div class="option-item ${S.t_typ===k?'checked':''}" onclick="S.t_typ='${k}';render()"><div class="option-checkbox">${S.t_typ===k?'✓':''}</div><div class="option-content"><div class="option-title">${t}</div><div class="option-desc">${d}</div></div><div class="option-price">${p}</div></div>`).join('')}
+            
+            <div class="section-header"><div class="section-icon">🔩</div><div class="section-title">Unterkonstruktion</div></div>
+            ${[['alu','Aluminium','Langlebig, kein Verziehen','18€/m² Arbeit'],
+               ['wpc','WPC Balken','Passend zu WPC Dielen','12€/m² Arbeit'],
+               ['holz','Holz Balken','Klassisch, kostengünstig','10€/m² Arbeit']
+            ].map(([k,t,d,p])=>`<div class="option-item ${S.t_uk===k?'checked':''}" onclick="S.t_uk='${k}';render()"><div class="option-checkbox">${S.t_uk===k?'✓':''}</div><div class="option-content"><div class="option-title">${t}</div><div class="option-desc">${d}</div></div><div class="option-price">${p}</div></div>`).join('')}
+            
+            <div class="section-header"><div class="section-icon">🔧</div><div class="section-title">Befestigung</div></div>
+            ${[['sicht','Sichtbare Verschraubung','Klassisch, einfacher','Inklusive'],
+               ['verdeckt','Verdeckte Clips','Eleganter, saubere Optik','+8€/m²']
+            ].map(([k,t,d,p])=>`<div class="option-item ${S.t_schraub===k?'checked':''}" onclick="S.t_schraub='${k}';render()"><div class="option-checkbox">${S.t_schraub===k?'✓':''}</div><div class="option-content"><div class="option-title">${t}</div><div class="option-desc">${d}</div></div><div class="option-price">${p}</div></div>`).join('')}`;
+    }
+
+    function renderPflaster(){
+        return `<h2 class="step-title">Ihre Pflasterfläche</h2><p class="step-subtitle">Art und Umfang</p>
+            <div class="range-container"><div class="range-header"><label class="form-label">Fläche</label><span class="range-value" id="p_flaecheV">${S.p_flaeche} m²</span></div>
+            <input type="range" min="10" max="200" value="${S.p_flaeche}" oninput="S.p_flaeche=+this.value;document.getElementById('p_flaecheV').textContent=this.value+' m²'"></div>
+            
+            <div class="section-header"><div class="section-icon">🧱</div><div class="section-title">Pflasterstein</div></div>
+            ${[['beton_standard','Betonpflaster Standard','Rechteck, klassisch','28€/m² Arbeit'],
+               ['beton_design','Betonpflaster Design','Mehrformate, modern','35€/m² Arbeit'],
+               ['klinker','Klinkerpflaster','Traditionell, langlebig','42€/m² Arbeit'],
+               ['naturstein','Naturstein','Hochwertig, individuell','55€/m² Arbeit'],
+               ['granit','Granitpflaster','Exklusiv, ewig haltbar','65€/m² Arbeit']
+            ].map(([k,t,d,p])=>`<div class="option-item ${S.p_typ===k?'checked':''}" onclick="S.p_typ='${k}';render()"><div class="option-checkbox">${S.p_typ===k?'✓':''}</div><div class="option-content"><div class="option-title">${t}</div><div class="option-desc">${d}</div></div><div class="option-price">${p}</div></div>`).join('')}
+            
+            <div class="section-header"><div class="section-icon">📐</div><div class="section-title">Verlegemuster</div></div>
+            ${[['reihe','Reihenverband','Einfach, schnell','Inklusive'],
+               ['fisch','Fischgrät','Elegant','+ 8€/m²'],
+               ['kreis','Kreisverlegung','Aufwendig, Blickfang','+15€/m²'],
+               ['roemisch','Römischer Verband','Mehrformat, edel','+12€/m²']
+            ].map(([k,t,d,p])=>`<div class="option-item ${S.p_muster===k?'checked':''}" onclick="S.p_muster='${k}';render()"><div class="option-checkbox">${S.p_muster===k?'✓':''}</div><div class="option-content"><div class="option-title">${t}</div><div class="option-desc">${d}</div></div><div class="option-price">${p}</div></div>`).join('')}
+            
+            <div class="section-header"><div class="section-icon">⚒️</div><div class="section-title">Inkludierte Arbeiten</div></div>
+            <div class="option-item ${S.p_aushub?'checked':''}" onclick="S.p_aushub=S.p_aushub?0:1;render()"><div class="option-checkbox">${S.p_aushub?'✓':''}</div><div class="option-content"><div class="option-title">Aushub & Entsorgung</div><div class="option-desc">Erdreich abtragen, abfahren</div></div><div class="option-price">15€/m²</div></div>
+            <div class="option-item ${S.p_unterbau?'checked':''}" onclick="S.p_unterbau=S.p_unterbau?0:1;render()"><div class="option-checkbox">${S.p_unterbau?'✓':''}</div><div class="option-content"><div class="option-title">Unterbau erstellen</div><div class="option-desc">Schotter, Splitt, verdichten</div></div><div class="option-price">25€/m²</div></div>
+            <div class="option-item ${S.p_randsteine?'checked':''}" onclick="S.p_randsteine=S.p_randsteine?0:1;render()"><div class="option-checkbox">${S.p_randsteine?'✓':''}</div><div class="option-content"><div class="option-title">Randsteine setzen</div><div class="option-desc">Einfassung in Beton</div></div><div class="option-price">18€/lfm</div></div>`;
+    }
+
+    function renderZaun(){
+        return `<h2 class="step-title">Ihr Zaun</h2><p class="step-subtitle">Typ und Länge</p>
+            <div class="range-container"><div class="range-header"><label class="form-label">Zaunlänge</label><span class="range-value" id="z_laengeV">${S.z_laenge} lfm</span></div>
+            <input type="range" min="5" max="100" value="${S.z_laenge}" oninput="S.z_laenge=+this.value;document.getElementById('z_laengeV').textContent=this.value+' lfm'"></div>
+            
+            <div class="section-header"><div class="section-icon">🏗️</div><div class="section-title">Zauntyp</div></div>
+            ${[['doppelstab','Doppelstabmattenzaun','Robust, beliebt','36€/lfm Arbeit'],
+               ['wpc','WPC Sichtschutzzaun','Modern, pflegeleicht','48€/lfm Arbeit'],
+               ['holz','Holzzaun','Klassisch, natürlich','42€/lfm Arbeit'],
+               ['alu','Aluminiumzaun','Edel, wartungsfrei','55€/lfm Arbeit'],
+               ['gabione','Gabionenzaun','Massiv, Steinoptik','85€/lfm Arbeit']
+            ].map(([k,t,d,p])=>`<div class="option-item ${S.z_typ===k?'checked':''}" onclick="S.z_typ='${k}';render()"><div class="option-checkbox">${S.z_typ===k?'✓':''}</div><div class="option-content"><div class="option-title">${t}</div><div class="option-desc">${d}</div></div><div class="option-price">${p}</div></div>`).join('')}
+            
+            <div class="section-header"><div class="section-icon">📏</div><div class="section-title">Zaunhöhe</div></div>
+            <div class="form-group"><select class="form-select" onchange="S.z_hoehe=this.value">
+                ${[['80','80 cm - Niedrig',''],['100','100 cm - Standard',''],['120','120 cm - Standard',''],['140','140 cm','+5€/lfm'],['160','160 cm','+8€/lfm'],['180','180 cm - Sichtschutz','+12€/lfm'],['200','200 cm - Hoch','+18€/lfm']].map(([v,t,p])=>`<option value="${v}" ${S.z_hoehe===v?'selected':''}>${t} ${p}</option>`).join('')}
+            </select></div>
+            
+            <div class="section-header"><div class="section-icon">🔨</div><div class="section-title">Fundament</div></div>
+            ${[['einschlag','Einschlaghülsen','Schnell, für leichte Böden','8€/lfm'],
+               ['beton','Punktfundamente','Standard, stabil','22€/lfm'],
+               ['streif','Streifenfundament','Massiv, für hohe Zäune','35€/lfm']
+            ].map(([k,t,d,p])=>`<div class="option-item ${S.z_fundament===k?'checked':''}" onclick="S.z_fundament='${k}';render()"><div class="option-checkbox">${S.z_fundament===k?'✓':''}</div><div class="option-content"><div class="option-title">${t}</div><div class="option-desc">${d}</div></div><div class="option-price">${p}</div></div>`).join('')}`;
+    }
+
+    function renderExtras(){
+        return `
+            <div class="option-item ${S.extras.beleuchtung?'checked':''}" onclick="S.extras.beleuchtung=S.extras.beleuchtung?0:1;render()"><div class="option-checkbox">${S.extras.beleuchtung?'✓':''}</div><div class="option-content"><div class="option-title">LED Beleuchtung einbauen</div><div class="option-desc">Spots, Streifen (Material extra)</div></div><div class="option-price">+120€ pauschal</div></div>
+            <div class="option-item ${S.extras.drainage?'checked':''}" onclick="S.extras.drainage=S.extras.drainage?0:1;render()"><div class="option-checkbox">${S.extras.drainage?'✓':''}</div><div class="option-content"><div class="option-title">Entwässerung/Drainage</div><div class="option-desc">Rinnen, Ablauf</div></div><div class="option-price">+25€/lfm</div></div>`;
+    }
+
+    function renderMaterialAuswahl(){
+        if(S.projekt==='terrasse'){
+            const belag=MATERIAL['t_'+S.t_typ];
+            const uk=MATERIAL['t_uk_'+S.t_uk];
+            return `<div class="section-header"><div class="section-icon">🪵</div><div class="section-title">Material Terrasse (${S.t_flaeche} m²)</div></div>
+                <div class="info-box"><div class="info-title">${belag.name}</div><div class="info-text">Preisspanne: <strong>${belag.min}€ - ${belag.max}€/m²</strong> | Kalkulation: ${belag.avg}€/m² = <strong>${belag.avg*S.t_flaeche}€</strong></div></div>
+                <div class="info-box"><div class="info-title">${uk.name}</div><div class="info-text">Preisspanne: <strong>${uk.min}€ - ${uk.max}€/m²</strong> | Kalkulation: ${uk.avg}€/m² = <strong>${uk.avg*S.t_flaeche}€</strong></div></div>
+                <div class="info-box"><div class="info-title">Clips & Befestigung</div><div class="info-text">Preisspanne: <strong>6€ - 12€/m²</strong> | Kalkulation: 8€/m² = <strong>${8*S.t_flaeche}€</strong></div></div>`;
+        }
+        if(S.projekt==='pflaster'){
+            const stein=MATERIAL['p_'+S.p_typ];
+            return `<div class="section-header"><div class="section-icon">🧱</div><div class="section-title">Material Pflaster (${S.p_flaeche} m²)</div></div>
+                <div class="info-box"><div class="info-title">${stein.name}</div><div class="info-text">Preisspanne: <strong>${stein.min}€ - ${stein.max}€/m²</strong> | Kalkulation: ${stein.avg}€/m² = <strong>${stein.avg*S.p_flaeche}€</strong></div></div>
+                ${S.p_unterbau?`<div class="info-box"><div class="info-title">Schotter & Splitt</div><div class="info-text">Preisspanne: <strong>8€ - 15€/m²</strong> | Kalkulation: 11€/m² = <strong>${11*S.p_flaeche}€</strong></div></div>`:''}
+                ${S.p_randsteine?`<div class="info-box"><div class="info-title">Randsteine</div><div class="info-text">ca. ${Math.round(Math.sqrt(S.p_flaeche)*4)} lfm | Preisspanne: <strong>8€ - 18€/lfm</strong> | Kalkulation: ~<strong>${12*Math.round(Math.sqrt(S.p_flaeche)*4)}€</strong></div></div>`:''}`;
+        }
+        if(S.projekt==='zaun'){
+            const zaun=MATERIAL['z_'+S.z_typ];
+            return `<div class="section-header"><div class="section-icon">🏗️</div><div class="section-title">Material Zaun (${S.z_laenge} lfm)</div></div>
+                <div class="info-box"><div class="info-title">${zaun.name}</div><div class="info-text">Preisspanne: <strong>${zaun.min}€ - ${zaun.max}€/lfm</strong> | Kalkulation: ${zaun.avg}€/lfm = <strong>${zaun.avg*S.z_laenge}€</strong></div></div>
+                <div class="info-box"><div class="info-title">Beton für Fundamente</div><div class="info-text">ca. ${Math.round(S.z_laenge/2.5)} Pfosten | Kalkulation: ~<strong>${Math.round(S.z_laenge/2.5)*12}€</strong></div></div>`;
+        }
+        return '';
+    }
+
+    function renderErgebnis(){
+        const c=calc();
+        return `<h2 class="step-title">✨ Ihre Kalkulation</h2>
+            <div class="summary-box">
+                <div class="summary-title">📋 ${S.projekt==='terrasse'?'Terrassenbau':S.projekt==='pflaster'?'Pflasterarbeiten':'Zaunbau'}</div>
+                <div style="opacity:0.8;margin-bottom:1rem">${S.mode==='arbeit'?'🔧 Nur Arbeitsleistung':'📦 Komplett mit Material'}</div>
+                
+                <div class="summary-section"><div class="summary-section-title">🔧 Arbeitsleistung</div>
+                ${c.arbeit.map(i=>`<div class="summary-item"><span>${i.l}</span><span>${i.p.toFixed(0)}€</span></div>`).join('')}
+                <div class="summary-item" style="font-weight:700;border-top:1px solid rgba(255,255,255,0.3);padding-top:0.8rem"><span>Σ Arbeit</span><span>${c.sumArbeit.toFixed(0)}€</span></div>
+                </div>
+                
+                ${S.mode==='komplett'?`
+                <div class="summary-section"><div class="summary-section-title">📦 Material (Richtwerte)</div>
+                ${c.material.map(i=>`<div class="summary-item"><span>${i.l}</span><span>~${i.p.toFixed(0)}€</span></div>`).join('')}
+                <div class="summary-item" style="font-weight:700;border-top:1px solid rgba(255,255,255,0.3);padding-top:0.8rem"><span>Σ Material (ca.)</span><span>~${c.sumMaterial.toFixed(0)}€</span></div>
+                </div>
+                `:''}
+                
+                <div class="summary-totals">
+                    <div class="summary-row"><span>Arbeit netto:</span><span>${c.sumArbeit.toFixed(0)}€</span></div>
+                    ${S.mode==='komplett'?`<div class="summary-row"><span>Material (geschätzt):</span><span>~${c.sumMaterial.toFixed(0)}€</span></div>`:''}
+                    <div class="summary-row"><span>Zwischensumme:</span><span>${(c.sumArbeit+(S.mode==='komplett'?c.sumMaterial:0)).toFixed(0)}€</span></div>
+                    <div class="summary-row"><span>MwSt 19%:</span><span>${((c.sumArbeit+(S.mode==='komplett'?c.sumMaterial:0))*0.19).toFixed(0)}€</span></div>
+                    <div class="summary-row big"><span>GESAMT:</span><span>${((c.sumArbeit+(S.mode==='komplett'?c.sumMaterial:0))*1.19).toFixed(0)}€</span></div>
+                </div>
+                
+                ${(c.sumArbeit+(S.mode==='komplett'?c.sumMaterial:0))>=2000?`<div class="rabatt-badge">🎉 Neukunden-Rabatt -10% möglich!<span>Nach Rabatt: ${(((c.sumArbeit+(S.mode==='komplett'?c.sumMaterial:0))*1.19)*0.9).toFixed(0)}€</span></div>`:''}
+            </div>
+            
+            <div class="disclaimer-box">
+                <div class="disclaimer-title">⚠️ Wichtige Hinweise</div>
+                <div class="disclaimer-text">
+                    ${S.mode==='komplett'?`<strong>Materialpreise sind Richtwerte!</strong> Die tatsächlichen Kosten hängen von Qualität, Marke und Händler ab. Wir empfehlen:<br>
+                    ✓ Material gemeinsam beim Händler auswählen<br>
+                    ✓ Preis vor Ort bestätigen lassen<br>
+                    ✓ Auf Angebote und Restposten achten<br><br>`:''}
+                    <strong>Diese Kalkulation ist unverbindlich.</strong> Der Endpreis wird nach Besichtigung vor Ort festgelegt. Bodenbeschaffenheit, Zugänglichkeit und Sonderwünsche können den Preis beeinflussen.
+                </div>
+            </div>
+            
+            <div class="contact-box">
+                <div class="contact-title">🎉 Interesse? Kostenlose Besichtigung!</div>
+                <p style="color:var(--gray)">Wir kommen vorbei und erstellen ein verbindliches Angebot</p>
+                <div class="contact-buttons">
+                    <a href="tel:+491747021338" class="btn-contact btn-call">📞 Anrufen</a>
+                    <a href="https://wa.me/491747021338?text=${encodeURIComponent('Hallo, ich interessiere mich für '+{terrasse:'Terrassenbau',pflaster:'Pflasterarbeiten',zaun:'Zaunbau'}[S.projekt]+'. Können wir einen Besichtigungstermin vereinbaren?')}" class="btn-contact btn-whatsapp">💬 WhatsApp</a>
+                    <a href="mailto:info@pn-garten-und-reinigung.com?subject=${encodeURIComponent({terrasse:'Terrassenbau',pflaster:'Pflasterarbeiten',zaun:'Zaunbau'}[S.projekt]+' Anfrage')}" class="btn-contact btn-email">✉️ E-Mail</a>
+                </div>
+                <p style="margin-top:1rem;font-size:0.85rem;color:var(--gray)"><strong>P&N Garten und Reinigung</strong><br>Martinstraße 2a, 68642 Bürstadt<br>+49 174 7021338 • info@pn-garten-und-reinigung.com</p>
+            </div>`;
+    }
+
+    function calc(){
+        let arbeit=[],material=[],sumArbeit=0,sumMaterial=0;
+        
+        if(S.projekt==='terrasse'){
+            const belagA=ARBEIT['t_'+S.t_typ]||36;
+            const ukA=ARBEIT['t_uk_'+S.t_uk]||12;
+            const schraubA=S.t_schraub==='verdeckt'?8:0;
+            arbeit.push({l:`Belag verlegen (${S.t_flaeche}m²)`,p:belagA*S.t_flaeche});
+            arbeit.push({l:`Unterkonstruktion (${S.t_flaeche}m²)`,p:ukA*S.t_flaeche});
+            if(schraubA>0) arbeit.push({l:'Verdeckte Montage',p:schraubA*S.t_flaeche});
+            if(S.t_stufen>0) arbeit.push({l:`${S.t_stufen} Stufen`,p:S.t_stufen*85});
+            if(S.t_gelaender>0) arbeit.push({l:`Geländer ${S.t_gelaender}lfm`,p:S.t_gelaender*55});
+            sumArbeit=arbeit.reduce((s,i)=>s+i.p,0);
+            
+            if(S.mode==='komplett'){
+                const belagM=MATERIAL['t_'+S.t_typ];
+                const ukM=MATERIAL['t_uk_'+S.t_uk];
+                material.push({l:`${belagM.name} (${S.t_flaeche}m²)`,p:belagM.avg*S.t_flaeche});
+                material.push({l:`${ukM.name} (${S.t_flaeche}m²)`,p:ukM.avg*S.t_flaeche});
+                material.push({l:'Clips & Befestigung',p:8*S.t_flaeche});
+                sumMaterial=material.reduce((s,i)=>s+i.p,0);
+            }
+        }
+        
+        if(S.projekt==='pflaster'){
+            const steinA=ARBEIT['p_'+S.p_typ]||28;
+            const musterA=ARBEIT['p_muster_'+S.p_muster]||0;
+            arbeit.push({l:`Pflaster verlegen (${S.p_flaeche}m²)`,p:steinA*S.p_flaeche});
+            if(musterA>0) arbeit.push({l:'Musteraufschlag',p:musterA*S.p_flaeche});
+            if(S.p_aushub) arbeit.push({l:'Aushub & Entsorgung',p:15*S.p_flaeche});
+            if(S.p_unterbau) arbeit.push({l:'Unterbau erstellen',p:25*S.p_flaeche});
+            const randLfm=Math.round(Math.sqrt(S.p_flaeche)*4);
+            if(S.p_randsteine) arbeit.push({l:`Randsteine (${randLfm}lfm)`,p:18*randLfm});
+            sumArbeit=arbeit.reduce((s,i)=>s+i.p,0);
+            
+            if(S.mode==='komplett'){
+                const steinM=MATERIAL['p_'+S.p_typ];
+                material.push({l:`${steinM.name} (${S.p_flaeche}m²)`,p:steinM.avg*S.p_flaeche});
+                if(S.p_unterbau) material.push({l:'Schotter & Splitt',p:11*S.p_flaeche});
+                material.push({l:'Fugensand',p:4*S.p_flaeche});
+                if(S.p_randsteine) material.push({l:`Randsteine (${randLfm}lfm)`,p:12*randLfm});
+                sumMaterial=material.reduce((s,i)=>s+i.p,0);
+            }
+        }
+        
+        if(S.projekt==='zaun'){
+            const zaunA=ARBEIT['z_'+S.z_typ]||36;
+            const hoeheA=ARBEIT['z_h_'+S.z_hoehe]||0;
+            const fundA=ARBEIT['z_fund_'+S.z_fundament]||22;
+            arbeit.push({l:`Zaun montieren (${S.z_laenge}lfm)`,p:zaunA*S.z_laenge});
+            if(hoeheA>0) arbeit.push({l:'Höhenzuschlag',p:hoeheA*S.z_laenge});
+            arbeit.push({l:'Fundamente',p:fundA*S.z_laenge});
+            if(S.z_tore>0) arbeit.push({l:`${S.z_tore} Gartentore`,p:S.z_tore*180});
+            if(S.z_sichtschutz) arbeit.push({l:'Sichtschutz einflechten',p:12*S.z_laenge});
+            sumArbeit=arbeit.reduce((s,i)=>s+i.p,0);
+            
+            if(S.mode==='komplett'){
+                const zaunM=MATERIAL['z_'+S.z_typ];
+                material.push({l:`${zaunM.name} (${S.z_laenge}lfm)`,p:zaunM.avg*S.z_laenge});
+                const pfosten=Math.round(S.z_laenge/2.5);
+                material.push({l:`Beton (${pfosten} Pfosten)`,p:pfosten*12});
+                if(S.z_sichtschutz) material.push({l:'Sichtschutzstreifen',p:5*S.z_laenge});
+                sumMaterial=material.reduce((s,i)=>s+i.p,0);
+            }
+        }
+        
+        // Extras
+        if(S.extras.beleuchtung){arbeit.push({l:'LED Beleuchtung',p:120});sumArbeit+=120;}
+        if(S.extras.drainage){const drLfm=S.projekt==='terrasse'?Math.sqrt(S.t_flaeche)*2:S.projekt==='pflaster'?Math.sqrt(S.p_flaeche)*2:S.z_laenge*0.3;arbeit.push({l:'Drainage',p:25*drLfm});sumArbeit+=25*drLfm;}
+        
+        return {arbeit,material,sumArbeit,sumMaterial};
+    }
+
+    function selProj(p){S.projekt=p;render();}
+    function setMode(m){S.mode=m;render();}
+    function render(){document.getElementById('wizardContent').innerHTML=steps[step]();}
+    function nextStep(){if(step===1&&!S.projekt){alert('Bitte Projekt wählen!');return;}if(step<5){step++;updateUI();}}
+    function prevStep(){if(step>1){step--;updateUI();}}
+    function updateUI(){render();document.querySelectorAll('.progress-step').forEach((s,i)=>{s.classList.remove('active','completed');if(i<step-1)s.classList.add('completed');if(i===step-1)s.classList.add('active');});document.getElementById('progressLine').style.width=((step-1)/4*100)+'%';document.getElementById('prevBtn').style.display=step>1?'block':'none';document.getElementById('nextBtn').style.display=step<5?'block':'none';document.getElementById('finishBtn').style.display=step===5?'block':'none';}
+    function resetCalc(){step=1;S.projekt=null;S.mode='arbeit';S.t_flaeche=20;S.p_flaeche=30;S.z_laenge=20;S.extras={beleuchtung:0,drainage:0};updateUI();}
+    document.addEventListener('DOMContentLoaded',updateUI);
+    </script>
+</body>
+</html>
